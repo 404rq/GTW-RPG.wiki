@@ -13,5 +13,13 @@ _(client) Display the given top bar text for the local player._
 
 **Exported functions**
 
-`dm  -- (client|server)` 
-_See above for more details_
+`dm(string text, player thePlayer, int red, int green, int blue)`  
+_(server) Pass information to given clients via the dm client function._
+
+`dm(string text, int red, int green, int blue)`  
+_(client) Display the given top bar text for the local player._
+
+
+**Requirements**
+
+None, _this resource is standalone and will work without need of other resources_
