@@ -4,11 +4,14 @@ GTWtopbar contains a few client side methods to display a DX text at the top of 
 
 **Functions available**
 
-`dm(string text, player thePlayer, int red, int green, int blue)  -- (server) Pass information to given clients via the dm client function.`
+`dm(string text, player thePlayer, int red, int green, int blue)`  
+_(server) Pass information to given clients via the dm client function._
 
-`dm(string text, int red, int green, int blue)  -- (client) Display the given top bar text for the local player`
+`dm(string text, int red, int green, int blue)`  
+_(client) Display the given top bar text for the local player._
 
 
 **Exported functions**
 
-`dm  -- (client|server)` _See above for more details_
+`dm  -- (client|server)` 
+_See above for more details_
