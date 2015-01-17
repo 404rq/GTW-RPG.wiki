@@ -1,5 +1,7 @@
 ## Template for documentation
-# GTWantispam
+
+# NAME_OF_RESOURCE
+
 Resource description (required)
 
 ## Functions available
