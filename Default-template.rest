@@ -17,4 +17,4 @@ None, _This resource doesn't have any exported functions._
 
 ## Requirements
 
-None, _This resource is independent and run without requirements of other resources._
+None, _This resource is independent and will run without requirements of other resources._
