@@ -1,6 +1,5 @@
-## Template for documentation
+Template for documentation
 
-# NAME_OF_RESOURCE
 
 Resource description (required)
 
