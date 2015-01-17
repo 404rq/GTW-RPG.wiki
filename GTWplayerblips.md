@@ -1,4 +1,3 @@
-# GTWplayerblips
 Modification to the default player blips resource, this will check for team colors, hide the blips between some teams and only show player blips of players within the radar area distance of 180 units, (available to local chat).
 
 ## Functions available
