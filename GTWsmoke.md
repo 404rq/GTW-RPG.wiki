@@ -1,8 +1,6 @@
-### Description
 GTWsmoke is a server side resource which creates animations and attach cigarettes to players hand to make it possible to smoke in game, use the command _"/smoke"_ to start smoke, press W to move and keep your cigarette and A or D to throw it away (finish smoking).
 
-<br>
-**Functions available**
+## Functions available
 
 `startSmoking(player thePlayer)`  
 _(server) Called by command handler, force the player to start smoke._
@@ -20,15 +18,11 @@ _Trigger the drag animation (bound to left mouse button click)._
 `quitPlayer(string quitType)`<br>
 _Clean up when a player quit the game._
 
-
-<br>
-**Exported functions**
+## Exported functions
 
 None, _This resource doesn't have any exported functions._
 
+## Requirements
 
-<br>
-**Requirements**
-
-bone_attach<br>
-GTWtopbar
+GTWtopbar<br>
+bone_attach (http://community.mtasa.com/index.php?p=resources&s=details&id=2540)
