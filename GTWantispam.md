@@ -1,4 +1,3 @@
-# GTWantispam
 This resource check all incoming commands, count them and block overflow in case of spam, it will also warn the player
 
 ## Functions available
