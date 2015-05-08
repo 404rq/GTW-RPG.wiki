@@ -1,1 +1,1 @@
-GTW Code, read more at http://games.albonius.com
+GTW Code, read more at http://www.gtw-games.org
